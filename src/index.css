@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Barlow Condensed", sans-serif;
+  --font-heading: "Bellefair", serif;
+  --font-body: "Barlow", sans-serif;
+
+  --color-primary: #d0d6f9;
+  --color-secondary: #0b0d17;
+}
