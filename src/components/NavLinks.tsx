@@ -1,0 +1,32 @@
+import type { JSX } from "react";
+import { NavLink } from "react-router";
+
+const links = ["home", "destination", "crew", "technology"];
+
+export default function NavLinks(): JSX.Element {
+  return (
+    <ul className="flex flex-col md:flex-row justify-center gap-8 md:gap-12 h-full mt-11.25 md:mt-0 leading-none">
+      {links.map(
+        (link: string, index: number): JSX.Element => (
+          <li key={link} className="md:h-full leading-none">
+            <NavLink
+              to={index === 0 ? "/" : `/${link}`}
+              className={({ isActive }) =>
+                `relative md:h-full flex items-center gap-3 text-white leading-4.75 uppercase after:content-[''] after:absolute after:-bottom-px after:left-0 after:w-full after:h-0.75 after:transition-colors after:duration-200 ${
+                  isActive
+                    ? "after:bg-white"
+                    : "after:bg-transparent hover:after:bg-white/50"
+                }`
+              }
+            >
+              <span className="tracking-[2.7px] font-bold block md:hidden lg:block">
+                {index < 10 ? `0${index}` : index}
+              </span>
+              <span className="block tracking-[2px] font-normal">{link}</span>
+            </NavLink>
+          </li>
+        ),
+      )}
+    </ul>
+  );
+}
