@@ -1,0 +1,72 @@
+import { useRef, useState, type JSX } from "react";
+import { NavLink } from "react-router";
+
+import NavLinks from "./NavLinks";
+
+import logoIcon from "../assets/shared/logo.svg";
+import menuIcon from "../assets/shared/icon-hamburger.svg";
+import closeIcon from "../assets/shared/icon-close.svg";
+
+export default function Navbar(): JSX.Element {
+  const [isMenuOpen, setIsMenuOpen] = useState<boolean>(false);
+  const menuRef = useRef<HTMLDialogElement>(null);
+
+  const handleOpenMenu = (): void => {
+    setIsMenuOpen(true);
+    requestAnimationFrame(() => {
+      menuRef.current?.showModal();
+    });
+  };
+  const handleCloseMenu = (): void => {
+    setIsMenuOpen(false);
+    menuRef.current?.close();
+  };
+  return (
+    <header className="fixed w-full top-0 left-0 px-6 md:pl-10 lg:pl-16 md:pr-0 lg:pt-10">
+      <nav className="h-22 md:h-24 w-full flex items-center gap-10 justify-between">
+        <NavLink
+          to="/"
+          className="transition-transform duration-200 hover:rotate-360"
+        >
+          <img src={logoIcon} alt="" className="w-10 md:w-auto" />
+        </NavLink>
+
+        <div className="relative hidden md:block flex-1 max-w-184 h-full bg-white/5 backdrop-blur-2xl xl:before:content-[''] xl:before:absolute before:w-140 xl:before:h-px xl:before:bg-white/25 xl:before:top-1/2 xl:before:-translate-y-1/2 xl:before:-left-132">
+          <NavLinks />
+        </div>
+
+        {/* Mobile Nav Menu */}
+        <div className="md:hidden">
+          <button
+            type="button"
+            className="transition-transform duration-200 hover:cursor-pointer hover:rotate-360"
+            onClick={handleOpenMenu}
+          >
+            <img src={menuIcon} alt="" />
+          </button>
+          {isMenuOpen && (
+            <dialog
+              ref={menuRef}
+              className="fixed top-0 z-1000 h-screen max-h-none right-0 left-auto m-0 ml-auto w-63.5 bg-white/15 backdrop-blur-2xl"
+              onCancel={handleCloseMenu}
+              onClose={handleCloseMenu}
+            >
+              <div className="h-22 flex items-center justify-end pr-6">
+                <button
+                  type="button"
+                  className="transition-transform duration-200 hover:cursor-pointer hover:rotate-360"
+                  onClick={handleCloseMenu}
+                >
+                  <img src={closeIcon} alt="" />
+                </button>
+              </div>
+              <div className="pl-8">
+                <NavLinks />
+              </div>
+            </dialog>
+          )}
+        </div>
+      </nav>
+    </header>
+  );
+}
