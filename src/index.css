@@ -7,6 +7,10 @@
 
   --color-primary: #d0d6f9;
   --color-secondary: #0b0d17;
+
+  --mobile-home-bg: url("./assets/home/background-home-mobile.jpg");
+  --tablet-home-bg: url("./assets/home/background-home-tablet.jpg");
+  --desktop-home-bg: url("./assets/home/background-home-desktop.jpg");
 }
 
 @utility container {
