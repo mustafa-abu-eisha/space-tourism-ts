@@ -12,7 +12,7 @@ export default function NavLinks(): JSX.Element {
             <NavLink
               to={index === 0 ? "/" : `/${link}`}
               className={({ isActive }) =>
-                `relative md:h-full flex items-center gap-3 text-white leading-4.75 uppercase after:content-[''] after:absolute after:-bottom-px after:left-0 after:w-full after:h-0.75 after:transition-colors after:duration-200 ${
+                `relative md:h-full flex items-center gap-3 text-white leading-4.75 uppercase after:content-[''] after:absolute after:top-0 md:after:top-auto after:right-0 md:after:right-auto md:after:-bottom-px md:after:left-0 after:w-0.75 md:after:w-full after:h-full md:after:h-0.75 after:transition-colors after:duration-200 ${
                   isActive
                     ? "after:bg-white"
                     : "after:bg-transparent hover:after:bg-white/50"
