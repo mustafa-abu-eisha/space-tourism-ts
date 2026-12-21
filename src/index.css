@@ -8,3 +8,7 @@
   --color-primary: #d0d6f9;
   --color-secondary: #0b0d17;
 }
+
+@utility container {
+  @apply max-w-full px-6 md:px-10 xl:max-w-277.5 xl:px-0 xl:mx-auto;
+}
