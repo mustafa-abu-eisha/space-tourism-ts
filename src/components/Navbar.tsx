@@ -22,7 +22,7 @@ export default function Navbar(): JSX.Element {
     menuRef.current?.close();
   };
   return (
-    <header className="fixed w-full top-0 left-0 px-6 md:pl-10 lg:pl-16 md:pr-0 lg:pt-10">
+    <header className="fixed w-full top-0 left-0 px-6 md:pl-10 xl:pl-16 md:pr-0 xl:pt-10">
       <nav className="h-22 md:h-24 w-full flex items-center gap-10 justify-between">
         <NavLink
           to="/"
@@ -47,7 +47,7 @@ export default function Navbar(): JSX.Element {
           {isMenuOpen && (
             <dialog
               ref={menuRef}
-              className="fixed top-0 z-1000 h-screen max-h-none right-0 left-auto m-0 ml-auto w-63.5 bg-white/15 backdrop-blur-2xl"
+              className="fixed top-0 z-1000 h-screen max-h-none right-0 left-auto m-0 ml-auto w-63.5 bg-secondary/15 backdrop-blur-2xl backdrop:bg-transparent"
               onCancel={handleCloseMenu}
               onClose={handleCloseMenu}
             >
