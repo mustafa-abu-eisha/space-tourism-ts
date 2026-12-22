@@ -1,4 +1,4 @@
-const images = import.meta.glob("../../assets/**/*.{webp,jpg}", {
+const images = import.meta.glob("../assets/**/*.{webp,jpg}", {
   eager: true,
   query: "?url",
   import: "default",
