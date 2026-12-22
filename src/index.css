@@ -11,6 +11,10 @@
   --mobile-home-bg: url("./assets/home/background-home-mobile.jpg");
   --tablet-home-bg: url("./assets/home/background-home-tablet.jpg");
   --desktop-home-bg: url("./assets/home/background-home-desktop.jpg");
+
+  --mobile-destination-bg: url("./assets/destination/background-destination-mobile.jpg");
+  --tablet-destination-bg: url("./assets/destination/background-destination-tablet.jpg");
+  --desktop-destination-bg: url("./assets/destination/background-destination-desktop.jpg");
 }
 
 @utility container {
