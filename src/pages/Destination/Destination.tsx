@@ -35,7 +35,7 @@ export default function Destination(): JSX.Element {
                       <NavLink
                         to={`/destination/${dest.name.toLowerCase()}`}
                         className={({ isActive }) =>
-                          `relative block h-8 text-sm md:text-[1rem] leading-[1.2] tracking-[2px] uppercase text-white before:content-[''] before:absolute before:w-full before:h-0.75 before:left-0 before:bottom-0 before:transition-colors before:duration-200 ${isActive ? "before:bg-white" : "before:bg-transparent hover:before:bg-white/50"}`
+                          `relative block h-8 text-sm md:text-[1rem] leading-[1.2] tracking-[2px] uppercase text-primary transition-colors duration-200 before:content-[''] before:absolute before:w-full before:h-0.75 before:left-0 before:bottom-0 before:transition-colors before:duration-200 ${isActive ? "text-white before:bg-white" : "before:bg-transparent hover:text-white hover:before:bg-white/50"}`
                         }
                       >
                         {dest.name}
