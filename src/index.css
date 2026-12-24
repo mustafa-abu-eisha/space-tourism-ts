@@ -19,6 +19,10 @@
   --mobile-crew-bg: url("./assets/crew/background-crew-mobile.jpg");
   --tablet-crew-bg: url("./assets/crew/background-crew-tablet.jpg");
   --desktop-crew-bg: url("./assets/crew/background-crew-desktop.jpg");
+
+  --mobile-technology-bg: url("./assets/technology/background-technology-mobile.jpg");
+  --tablet-technology-bg: url("./assets/technology/background-technology-tablet.jpg");
+  --desktop-technology-bg: url("./assets/technology/background-technology-desktop.jpg");
 }
 
 @utility container {
