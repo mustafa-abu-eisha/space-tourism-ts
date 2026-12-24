@@ -21,7 +21,7 @@ export default function Home(): JSX.Element {
         <div className="grid place-content-center xl:place-content-end">
           <NavLink
             to="/destination"
-            className="size-36 md:size-68 flex items-center justify-center rounded-full bg-white font-heading text-secondary text-lg md:text-[2rem] leading-[1.146] uppercase ring-66 md:ring-88 ring-transparent transition-colors duration-200 hover:text-secondary/50 hover:ring-white/10"
+            className="size-36 md:size-68 flex items-center justify-center rounded-full bg-white font-heading text-secondary text-lg md:text-[2rem] leading-[1.146] uppercase ring-66 md:ring-88 ring-transparent transition-colors duration-200 hover:text-secondary/50 hover:ring-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             Explore
           </NavLink>

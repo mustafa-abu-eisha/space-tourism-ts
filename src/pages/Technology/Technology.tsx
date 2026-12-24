@@ -32,7 +32,7 @@ export default function Technology(): JSX.Element {
               />
               <img
                 src={getImageSrc(technology.images.desktop)}
-                alt=""
+                alt={technology.name}
                 className="w-full h-64.75 md:h-89.75 lg:h-auto object-cover"
               />
             </picture>
@@ -45,7 +45,7 @@ export default function Technology(): JSX.Element {
                     <NavLink
                       to={`/technology/${toKebabCase(tech.name)}`}
                       className={({ isActive }) =>
-                        `grid place-content-center size-10 md:size-14 lg:size-20 rounded-full font-heading text-2xl lg:text-[2rem] leading-[1.146] bg-transparent border transition-colors duration-200 ${isActive ? "bg-white text-secondary border-white" : "bg-transparent text-white border-white/25 hover:border-white"}`
+                        `grid place-content-center size-10 md:size-14 lg:size-20 rounded-full font-heading text-2xl lg:text-[2rem] leading-[1.146] bg-transparent border transition-colors duration-200 ${isActive ? "bg-white text-secondary border-white" : "bg-transparent text-white border-white/25 hover:border-white"} focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white`
                       }
                     >
                       {index + 1}
@@ -56,11 +56,11 @@ export default function Technology(): JSX.Element {
             </ul>
 
             <div className="max-w-lg">
-              <div className="flex flex-col font-heading text-white uppercase">
-                <h1 className="order-2 text-2xl md:text-[2.5rem] xl:text-[3.5rem] leading-[1.146] my-4 lg:mb-6.5">
+              <div className="flex flex-col-reverse font-heading text-white uppercase">
+                <h1 className="text-2xl md:text-[2.5rem] xl:text-[3.5rem] leading-[1.146] my-4 lg:mb-6.5">
                   {technology.name}
                 </h1>
-                <h2 className="order-1 text-lg md:text-2xl xl:text-[2rem] leading-[1.146] opacity-50">
+                <h2 className="text-lg md:text-2xl xl:text-[2rem] leading-[1.146] opacity-50">
                   The terminology...
                 </h2>
               </div>

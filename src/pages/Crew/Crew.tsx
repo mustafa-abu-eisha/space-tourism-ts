@@ -22,11 +22,11 @@ export default function Crew(): JSX.Element {
         <div className="flex-1 grid grid-cols-1 lg:grid-cols-2 grid-rows-[auto_1fr] lg:grid-rows-none gap-8 mt-6">
           <div className="flex flex-col">
             <div className="flex-1 md:max-w-lg lg:max-w-full mx-auto flex flex-col lg:justify-center pt-10 lg:pt-0">
-              <div className="flex flex-col font-heading text-white uppercase">
-                <h1 className="order-2 text-2xl md:text-[2.5rem] lg:text-[3.5rem] leading-[1.146] mt-2 md:mt-4 lg:mt-4 mb-6 lg:mb-6.5">
+              <div className="flex flex-col-reverse font-heading text-white uppercase">
+                <h1 className="text-2xl md:text-[2.5rem] lg:text-[3.5rem] leading-[1.146] mt-2 md:mt-4 lg:mt-4 mb-6 lg:mb-6.5">
                   {crew.name}
                 </h1>
-                <h2 className="order-1 text-lg md:text-2xl lg:text-[2rem] leading-[1.146] opacity-50">
+                <h2 className="text-lg md:text-2xl lg:text-[2rem] leading-[1.146] opacity-50">
                   {crew.role}
                 </h2>
               </div>
@@ -42,8 +42,9 @@ export default function Crew(): JSX.Element {
                     <NavLink
                       to={`/crew/${toKebabCase(member.name)}`}
                       className={({ isActive }) =>
-                        `block size-2.5 lg:size-3.75 rounded-full bg-white transition-opacity duration-200 ${isActive ? "opacity-100" : "opacity-17 hover:opacity-50"}`
+                        `block size-2.5 lg:size-3.75 rounded-full transition-colors duration-200 ${isActive ? "bg-white" : "bg-white/17 hover:bg-white/50"} focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white`
                       }
+                      aria-label={`View ${member.name}'s profile`}
                     ></NavLink>
                   </li>
                 ),
@@ -53,8 +54,8 @@ export default function Crew(): JSX.Element {
           <div className="relative grid place-content-center">
             <img
               src={getImageSrc(crew.image)}
-              alt=""
-              className="absolute inset-0 md:bottom-[clamp(-208px,calc(-1119px+100vh),-95px)] lg:bottom-0 mask-b-from-85% lg:mask-b-from-80% max-w-full max-h-full md:max-h-140 lg:max-h-full m-auto object-contain"
+              alt={crew.name}
+              className="absolute left-1/2 -translate-x-1/2 md:bottom-[clamp(-208px,calc(-1119px+100vh),-95px)] lg:bottom-0 mask-b-from-85% lg:mask-b-from-80% max-w-full max-h-full md:max-h-140 lg:max-h-full m-auto object-contain"
             />
           </div>
         </div>
