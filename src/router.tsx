@@ -10,6 +10,7 @@ export const router = createBrowserRouter([
       { index: true, Component: Home },
       { path: "destination/:name?", lazy: () => import("./pages/Destination") },
       { path: "crew/:name?", lazy: () => import("./pages/Crew") },
+      { path: "technology/:name?", lazy: () => import("./pages/Technology") },
     ],
   },
 ]);
