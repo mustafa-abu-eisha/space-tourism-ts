@@ -15,6 +15,10 @@
   --mobile-destination-bg: url("./assets/destination/background-destination-mobile.jpg");
   --tablet-destination-bg: url("./assets/destination/background-destination-tablet.jpg");
   --desktop-destination-bg: url("./assets/destination/background-destination-desktop.jpg");
+
+  --mobile-crew-bg: url("./assets/crew/background-crew-mobile.jpg");
+  --tablet-crew-bg: url("./assets/crew/background-crew-tablet.jpg");
+  --desktop-crew-bg: url("./assets/crew/background-crew-desktop.jpg");
 }
 
 @utility container {
