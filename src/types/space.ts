@@ -22,3 +22,12 @@ export interface TechnologyTypes {
   };
   description: string;
 }
+
+export interface NavLinksTypes {
+  isOpen?: boolean;
+  handleCloseMenu?: () => void;
+}
+
+export interface NotFoundTypes {
+  pageName: string;
+}
