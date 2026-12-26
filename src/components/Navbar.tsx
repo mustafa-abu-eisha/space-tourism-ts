@@ -34,7 +34,7 @@ export default function Navbar(): JSX.Element {
     return () => desktop.removeEventListener("change", closeOnDesktop);
   }, []);
   return (
-    <header className="fixed z-40 w-full top-0 left-0 px-6 md:pl-10 xl:pl-16 md:pr-0 xl:pt-10">
+    <header className="absolute z-40 w-full top-0 left-0 px-6 md:pl-10 xl:pl-16 md:pr-0 xl:pt-10">
       <nav className="h-22 md:h-24 w-full flex items-center gap-10 justify-between">
         <NavLink
           to="/"
