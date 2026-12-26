@@ -51,11 +51,11 @@ export default function Crew(): JSX.Element {
               )}
             </ul>
           </div>
-          <div className="relative grid place-content-center">
+          <div className="relative grid place-content-center md:min-h-116 lg:min-h-0">
             <img
               src={getImageSrc(crew.image)}
               alt={crew.name}
-              className="absolute left-1/2 -translate-x-1/2 md:bottom-[clamp(-208px,calc(-1119px+100vh),-95px)] lg:bottom-0 mask-b-from-85% lg:mask-b-from-80% max-w-full max-h-full md:max-h-140 lg:max-h-full m-auto object-contain"
+              className="absolute left-1/2 -translate-x-1/2 md:-bottom-24 lg:bottom-0 lg:top-0 mask-b-from-85% lg:mask-b-from-80% max-w-full max-h-full md:max-h-140 lg:max-h-full m-auto object-contain"
             />
           </div>
         </div>
