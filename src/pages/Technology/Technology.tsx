@@ -44,6 +44,7 @@ export default function Technology(): JSX.Element {
                   <li key={tech.name}>
                     <NavLink
                       to={`/technology/${toKebabCase(tech.name)}`}
+                      aria-label={`${index + 1}: ${tech.name}`}
                       className={({ isActive }) =>
                         `grid place-content-center size-10 md:size-14 lg:size-20 rounded-full font-heading text-2xl lg:text-[2rem] leading-[1.146] bg-transparent border transition-colors duration-200 ${isActive ? "bg-white text-secondary border-white" : "bg-transparent text-white border-white/25 hover:border-white"} focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white`
                       }
